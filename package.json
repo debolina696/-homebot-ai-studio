@@ -1,0 +1,8 @@
+{
+  "name": "homebot-ai-studio",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && cp -rf index.html assets icons manifest.json favicon.svg apple-touch-icon.png _redirects dist/ 2>/dev/null || true"
+  }
+}
