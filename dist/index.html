@@ -4,12 +4,11 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
-    <!-- Zoom allowed (accessibility); notch-safe on iPhone -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>HomeBot AI — Luxury Interior CAD & Furnishings Studio</title>
     <meta name="description" content="HomeBot AI: shop interior furnishings, plan rooms in 2D CAD, walk through them in 3D, and get AI design help in 13 Indian languages." />
 
-    <!-- PWA: Android, iOS, Windows -->
+    <!-- PWA -->
     <link rel="manifest" href="/manifest.json" />
     <meta name="theme-color" content="#070d17" />
     <meta name="mobile-web-app-capable" content="yes" />
@@ -18,7 +17,7 @@
     <meta name="apple-mobile-web-app-title" content="HomeBot AI" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 
-    <!-- Fonts: fast, non-blocking -->
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
@@ -28,24 +27,6 @@
     <meta property="og:description" content="AI-powered interior design app with 2D CAD blueprints, 3D walk-throughs, and a 13 Indian languages assistant." />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=80" />
-
-    <!-- Instant cleanup of stale service workers on mobile devices -->
-    <script>
-      (function() {
-        try {
-          if ('serviceWorker' in navigator) {
-            navigator.serviceWorker.getRegistrations().then(function(regs) {
-              for (var i = 0; i < regs.length; i++) { regs[i].unregister(); }
-            }).catch(function() {});
-          }
-          if ('caches' in window) {
-            caches.keys().then(function(keys) {
-              for (var i = 0; i < keys.length; i++) { caches.delete(keys[i]); }
-            }).catch(function() {});
-          }
-        } catch (e) {}
-      })();
-    </script>
 
     <!-- Razorpay: async so it never blocks first paint -->
     <script async src="https://checkout.razorpay.com/v1/checkout.js"></script>
