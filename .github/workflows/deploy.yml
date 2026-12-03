@@ -34,7 +34,7 @@ jobs:
 
       - name: Build frontend for GitHub Pages
         working-directory: frontend
-        run: npm run build -- --base=/homebot-ai-studio/
+        run: npm run build -- --base=/-homebot-ai-studio/
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
