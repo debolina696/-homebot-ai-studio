@@ -1,0 +1,49 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+    function isDirector() {
+      return isSignedIn() && request.auth.token.email == 'debolina696@gmail.com';
+    }
+
+    // Publicly readable product catalog; only Director can write
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if isDirector();
+    }
+
+    // Product reviews: anyone can read; signed-in user can create their own
+    match /reviews/{reviewId} {
+      allow read: if true;
+      allow create: if isSignedIn();
+      allow update, delete: if isDirector();
+    }
+
+    // Customer carts: strictly isolated per user or Director
+    match /carts/{userId} {
+      allow read, write: if isSignedIn() && (request.auth.uid == userId || isDirector());
+    }
+
+    // Orders: customer can only read/create/update their own orders; Director sees all
+    match /orders/{orderId} {
+      allow read: if isSignedIn() && (resource.data.userId == request.auth.uid || isDirector());
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      allow update: if isSignedIn() && (resource.data.userId == request.auth.uid || isDirector());
+      allow delete: if isDirector();
+    }
+
+    // Support Tickets: customer can only read/create their own tickets; Director/Admin can manage
+    match /tickets/{ticketId} {
+      allow read: if isSignedIn() && (resource.data.userId == request.auth.uid || isDirector());
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if isDirector();
+    }
+
+    // Sub-admins: Director only
+    match /subAdmins/{subId} {
+      allow read, write: if isDirector();
+    }
+  }
+}

@@ -1,0 +1,612 @@
+[
+  {
+    "id": 1,
+    "title": "Royale Teak 3-Seater Chesterfield Sofa",
+    "room": "living",
+    "brand": "Durian",
+    "style": "Classic Luxury",
+    "price": 48999,
+    "originalPrice": 64999,
+    "rating": 4.8,
+    "reviewsCount": 142,
+    "stock": 12,
+    "dimensions": {
+      "length": 7.2,
+      "width": 3.1,
+      "height": 2.9,
+      "unit": "ft"
+    },
+    "cadShape": "rect",
+    "cadColor": "#3B82F6",
+    "model3dType": "sofa",
+    "colors": [
+      "Deep Amber Tan",
+      "Navy Velvet",
+      "Emerald Forest"
+    ],
+    "material": "Full Grain Leatherette & Solid Teak",
+    "warranty": "5 Years Manufacturer Warranty",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=640&q=75",
+      "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "Masterfully upholstered deep-buttoned Chesterfield with solid kiln-dried teak wood foundation. High-density foam seating with pocketed springs for ultimate relaxation.",
+    "featured": true,
+    "festivalSale": true
+  },
+  {
+    "id": 2,
+    "title": "Marble-Top Minimalist Nesting Coffee Tables",
+    "room": "living",
+    "brand": "Pepperfry",
+    "style": "Modern Minimalist",
+    "price": 14499,
+    "originalPrice": 18999,
+    "rating": 4.7,
+    "reviewsCount": 88,
+    "stock": 24,
+    "dimensions": {
+      "length": 3,
+      "width": 3,
+      "height": 1.5,
+      "unit": "ft"
+    },
+    "cadShape": "circle",
+    "cadColor": "#E2E8F0",
+    "model3dType": "table",
+    "colors": [
+      "White Carrara & Gold",
+      "Black Marquina & Black"
+    ],
+    "material": "Engineered Italian Marble & Stainless Steel",
+    "warranty": "3 Years Warranty",
+    "image": "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "Set of two nesting round tables featuring natural veined composite Italian marble and brushed brass PVD coated steel frames.",
+    "featured": false,
+    "festivalSale": true
+  },
+  {
+    "id": 3,
+    "title": "Aura Ambient Arch Floor Lamp with Marble Base",
+    "room": "living",
+    "brand": "Home Centre",
+    "style": "Contemporary",
+    "price": 7999,
+    "originalPrice": 11999,
+    "rating": 4.9,
+    "reviewsCount": 56,
+    "stock": 15,
+    "dimensions": {
+      "length": 1.5,
+      "width": 1.5,
+      "height": 6.2,
+      "unit": "ft"
+    },
+    "cadShape": "circle",
+    "cadColor": "#F59E0B",
+    "model3dType": "lamp",
+    "colors": [
+      "Brushed Brass Gold",
+      "Matte Carbon"
+    ],
+    "material": "Solid Marble Base & Spun Brass Diffuser",
+    "warranty": "2 Years Electrical Warranty",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "Over-arching sweeping floor lamp casting warm ambient lighting over seating lounges. Foot switch control with 3-step dimming.",
+    "featured": true,
+    "festivalSale": false
+  },
+  {
+    "id": 4,
+    "title": "Sanctuary King Bed with Hydraulic Storage",
+    "room": "bedroom",
+    "brand": "Urban Ladder",
+    "style": "Modern Minimalist",
+    "price": 42999,
+    "originalPrice": 58000,
+    "rating": 4.9,
+    "reviewsCount": 215,
+    "stock": 9,
+    "dimensions": {
+      "length": 6.8,
+      "width": 6.2,
+      "height": 3.5,
+      "unit": "ft"
+    },
+    "cadShape": "rect",
+    "cadColor": "#8B5CF6",
+    "model3dType": "bed",
+    "colors": [
+      "Walnut Brown",
+      "Honey Oak",
+      "Smoky Grey"
+    ],
+    "material": "Engineered Wood with German Gas-Lift Struts",
+    "warranty": "5 Years Warranty",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "King sized bed with acoustic cushioned upholstered headboard, dual USB charging ports, and effortless gas-lift under-bed storage.",
+    "featured": true,
+    "festivalSale": true
+  },
+  {
+    "id": 5,
+    "title": "Oslo 2-Drawer Floating Nightstand Pair",
+    "room": "bedroom",
+    "brand": "IKEA",
+    "style": "Scandinavian",
+    "price": 9499,
+    "originalPrice": 12999,
+    "rating": 4.6,
+    "reviewsCount": 74,
+    "stock": 18,
+    "dimensions": {
+      "length": 1.8,
+      "width": 1.4,
+      "height": 1.6,
+      "unit": "ft"
+    },
+    "cadShape": "rect",
+    "cadColor": "#94A3B8",
+    "model3dType": "nightstand",
+    "colors": [
+      "Natural Oak",
+      "Matte White"
+    ],
+    "material": "Solid Oak Veneer & Soft-Close Slides",
+    "warranty": "3 Years Warranty",
+    "image": "https://images.unsplash.com/photo-1532372320572-cda25653a26d?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1532372320572-cda25653a26d?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "Clean wall-mounted nightstand pair with integrated wire management channel and silent soft-closing drawer glides.",
+    "featured": false,
+    "festivalSale": false
+  },
+  {
+    "id": 6,
+    "title": "SlumberRest 10-Inch Orthopedic Memory Foam Mattress",
+    "room": "bedroom",
+    "brand": "Wakefit",
+    "style": "Ergonomic",
+    "price": 18499,
+    "originalPrice": 24999,
+    "rating": 4.8,
+    "reviewsCount": 420,
+    "stock": 35,
+    "dimensions": {
+      "length": 6.5,
+      "width": 6,
+      "height": 0.83,
+      "unit": "ft"
+    },
+    "cadShape": "rect",
+    "cadColor": "#CBD5E1",
+    "model3dType": "mattress",
+    "colors": [
+      "Cloud White & Breathable Grey"
+    ],
+    "material": "Cool Gel Infused Memory Foam & High Resilience Base",
+    "warranty": "10 Years Replacement Guarantee",
+    "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "Scientifically crafted 5-zone body alignment orthopedic mattress with temperature regulating bamboo-fibre cover.",
+    "featured": true,
+    "festivalSale": true
+  },
+  {
+    "id": 7,
+    "title": "Artisan Sheesham 6-Seater Dining Suite",
+    "room": "dining",
+    "brand": "Durian",
+    "style": "Traditional Indian",
+    "price": 36999,
+    "originalPrice": 48999,
+    "rating": 4.8,
+    "reviewsCount": 112,
+    "stock": 8,
+    "dimensions": {
+      "length": 5.8,
+      "width": 3.2,
+      "height": 2.5,
+      "unit": "ft"
+    },
+    "cadShape": "rect",
+    "cadColor": "#EC4899",
+    "model3dType": "dining_set",
+    "colors": [
+      "Natural Teak Finish",
+      "Honey Sheesham"
+    ],
+    "material": "Pure Solid Indian Rosewood (Sheesham)",
+    "warranty": "7 Years Termite & Structural Warranty",
+    "image": "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "Heirloom quality 6-seater dining table with ergonomically contoured high-back chairs, finished with anti-water lacquer.",
+    "featured": true,
+    "festivalSale": true
+  },
+  {
+    "id": 8,
+    "title": "Mid-Century 3-Door Dining Buffet Credenza",
+    "room": "dining",
+    "brand": "Pepperfry",
+    "style": "Mid-Century",
+    "price": 21999,
+    "originalPrice": 28999,
+    "rating": 4.7,
+    "reviewsCount": 63,
+    "stock": 14,
+    "dimensions": {
+      "length": 4.8,
+      "width": 1.5,
+      "height": 2.8,
+      "unit": "ft"
+    },
+    "cadShape": "rect",
+    "cadColor": "#F472B6",
+    "model3dType": "cabinet",
+    "colors": [
+      "Smoked Walnut with Fluted Glass"
+    ],
+    "material": "Solid Wood Legs, Fluted Tempered Glass & Brass Knobs",
+    "warranty": "3 Years Warranty",
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "Elegant dinnerware storage sideboard with internal wine rack, adjustable shelves, and fluted glass showcase windows.",
+    "featured": false,
+    "festivalSale": false
+  },
+  {
+    "id": 9,
+    "title": "Smart L-Shape Modular Kitchen Cabinetry System",
+    "room": "kitchen",
+    "brand": "Godrej Interio",
+    "style": "Modern Minimalist",
+    "price": 84999,
+    "originalPrice": 110000,
+    "rating": 4.9,
+    "reviewsCount": 94,
+    "stock": 5,
+    "dimensions": {
+      "length": 8.5,
+      "width": 2,
+      "height": 7,
+      "unit": "ft"
+    },
+    "cadShape": "l_shape",
+    "cadColor": "#10B981",
+    "model3dType": "kitchen_counter",
+    "colors": [
+      "Olive Sage & Brass",
+      "Midnight Blue & Chrome",
+      "Pure Gloss White"
+    ],
+    "material": "BWP Marine Ply (IS 710) with Anti-Scratch Acrylic",
+    "warranty": "10 Years Warranty",
+    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "Custom-fit modular kitchen unit with Blum soft-close tandem drawers, spice pullouts, cutlery organizers, and quartz countertop compatibility.",
+    "featured": true,
+    "festivalSale": true
+  },
+  {
+    "id": 10,
+    "title": "Commercial Solid Granite Kitchen Island with Breakfast Bar",
+    "room": "kitchen",
+    "brand": "Urban Ladder",
+    "style": "Industrial Modern",
+    "price": 32999,
+    "originalPrice": 42000,
+    "rating": 4.7,
+    "reviewsCount": 41,
+    "stock": 7,
+    "dimensions": {
+      "length": 5,
+      "width": 2.8,
+      "height": 3,
+      "unit": "ft"
+    },
+    "cadShape": "rect",
+    "cadColor": "#059669",
+    "model3dType": "island",
+    "colors": [
+      "Black Galaxy Granite & Teak Wood"
+    ],
+    "material": "Natural Jet Granite Top with Hardwood Base & Stools",
+    "warranty": "5 Years Warranty",
+    "image": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "Multifunctional preparation island with double power sockets for kitchen appliances, pot hanger hooks, and 2 included matching barstools.",
+    "featured": false,
+    "festivalSale": false
+  },
+  {
+    "id": 11,
+    "title": "Apex Dual-Motor Electric Height-Adjustable Desk",
+    "room": "study",
+    "brand": "Green Soul",
+    "style": "Modern Minimalist",
+    "price": 24999,
+    "originalPrice": 32999,
+    "rating": 4.9,
+    "reviewsCount": 187,
+    "stock": 22,
+    "dimensions": {
+      "length": 4.8,
+      "width": 2.4,
+      "height": 2.5,
+      "unit": "ft"
+    },
+    "cadShape": "rect",
+    "cadColor": "#F59E0B",
+    "model3dType": "desk",
+    "colors": [
+      "Solid Walnut Desktop & Matte Black Frame",
+      "Maple & White"
+    ],
+    "material": "Dual Heavy-Duty Motors & FSC Certified Hardwood",
+    "warranty": "5 Years Motor Warranty",
+    "image": "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "Digital LED preset height memory (from 72cm to 120cm), anti-collision collision sensor, and integrated cable concealment management duct.",
+    "featured": true,
+    "festivalSale": true
+  },
+  {
+    "id": 12,
+    "title": "ErgoPro 3D Mesh Executive High-Back Chair",
+    "room": "study",
+    "brand": "Green Soul",
+    "style": "Ergonomic",
+    "price": 13999,
+    "originalPrice": 19999,
+    "rating": 4.8,
+    "reviewsCount": 310,
+    "stock": 40,
+    "dimensions": {
+      "length": 2.2,
+      "width": 2.2,
+      "height": 4,
+      "unit": "ft"
+    },
+    "cadShape": "circle",
+    "cadColor": "#D97706",
+    "model3dType": "office_chair",
+    "colors": [
+      "Space Grey Mesh",
+      "Obsidian Black"
+    ],
+    "material": "Class 4 Korean Gas Lift & Breathable Korean Mesh",
+    "warranty": "3 Years Warranty",
+    "image": "https://images.unsplash.com/photo-1580481077195-c3a821a506cb?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1580481077195-c3a821a506cb?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "Adjustable dynamic lumbar curve support, 4D armrests, 135-degree synchro recline with tilt lock, and nylon caster wheels.",
+    "featured": false,
+    "festivalSale": true
+  },
+  {
+    "id": 13,
+    "title": "Parampara Hand-Carved Teak Mandir with Brass Bells",
+    "room": "puja",
+    "brand": "Durian",
+    "style": "Traditional Indian",
+    "price": 27999,
+    "originalPrice": 38000,
+    "rating": 5,
+    "reviewsCount": 89,
+    "stock": 6,
+    "dimensions": {
+      "length": 3.5,
+      "width": 2,
+      "height": 4.8,
+      "unit": "ft"
+    },
+    "cadShape": "rect",
+    "cadColor": "#D97706",
+    "model3dType": "mandir",
+    "colors": [
+      "Antiqued Gold Teak",
+      "Dark Walnut Sheesham"
+    ],
+    "material": "100% Solid Indian Teak Wood with Solid Brass Finials",
+    "warranty": "Lifetime Termite Resistance Guarantee",
+    "image": "https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1609766857041-ed402ea8069a?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "Auspicious home temple designed as per Vastu Shastra. Features handcrafted Om jali work, pullout Prasad tray, 2 storage drawers for agarbatti, and hanging brass temple bells.",
+    "featured": true,
+    "festivalSale": true
+  },
+  {
+    "id": 14,
+    "title": "Divine Brass Pooja Urli with Floating Diya Set",
+    "room": "puja",
+    "brand": "Home Centre",
+    "style": "Traditional Indian",
+    "price": 3499,
+    "originalPrice": 4999,
+    "rating": 4.9,
+    "reviewsCount": 154,
+    "stock": 30,
+    "dimensions": {
+      "length": 1.5,
+      "width": 1.5,
+      "height": 0.8,
+      "unit": "ft"
+    },
+    "cadShape": "circle",
+    "cadColor": "#F59E0B",
+    "model3dType": "pooja_urli",
+    "colors": [
+      "Authentic Mirror Brass Finish"
+    ],
+    "material": "Virgin Brass with Protective Tarnish-Resistant Coating",
+    "warranty": "1 Year Warranty",
+    "image": "https://images.unsplash.com/photo-1545048702-79362596CDC9?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1545048702-79362596CDC9?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "Traditional 14-inch heavy cast brass urli vessel with peacock engraved handles, designed for floating fresh flower petals and diyas at your sacred entrance.",
+    "featured": false,
+    "festivalSale": true
+  },
+  {
+    "id": 15,
+    "title": "Aquashine LED Backlit Vanity Counter & Smart Mirror",
+    "room": "bathroom",
+    "brand": "Jaquar",
+    "style": "Contemporary",
+    "price": 19999,
+    "originalPrice": 27999,
+    "rating": 4.8,
+    "reviewsCount": 68,
+    "stock": 11,
+    "dimensions": {
+      "length": 3.2,
+      "width": 1.8,
+      "height": 2.8,
+      "unit": "ft"
+    },
+    "cadShape": "rect",
+    "cadColor": "#06B6D4",
+    "model3dType": "vanity",
+    "colors": [
+      "Matte Slate Grey & Brushed Nickel"
+    ],
+    "material": "100% Water-Resistant PVC Board & Ceramic Basin",
+    "warranty": "5 Years jaquar Warranty",
+    "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "Complete moisture-proof bathroom vanity with seamless undermount porcelain wash basin, touch-sensor defogging smart LED mirror, and soft-close cabinets.",
+    "featured": true,
+    "festivalSale": false
+  },
+  {
+    "id": 16,
+    "title": "Thermostatic Rain Shower Column with Waterfall Spout",
+    "room": "bathroom",
+    "brand": "Jaquar",
+    "style": "Modern Minimalist",
+    "price": 15999,
+    "originalPrice": 22499,
+    "rating": 4.9,
+    "reviewsCount": 104,
+    "stock": 19,
+    "dimensions": {
+      "length": 1,
+      "width": 1.5,
+      "height": 4.5,
+      "unit": "ft"
+    },
+    "cadShape": "circle",
+    "cadColor": "#0891B2",
+    "model3dType": "shower",
+    "colors": [
+      "Matte Black Gunmetal",
+      "Polished Chrome"
+    ],
+    "material": "Solid DZR Brass with Ceramic Disc Cartridge",
+    "warranty": "10 Years Jaquar Warranty",
+    "image": "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "300mm ultra-slim stainless steel overhead rain head with 38°C anti-scald thermostatic mixer valve, body jets, and handheld spray.",
+    "featured": false,
+    "festivalSale": true
+  },
+  {
+    "id": 17,
+    "title": "Veranda All-Weather Wicker Patio Lounge Set",
+    "room": "exterior",
+    "brand": "Pepperfry",
+    "style": "Bohemian / Outdoor",
+    "price": 22999,
+    "originalPrice": 31999,
+    "rating": 4.7,
+    "reviewsCount": 76,
+    "stock": 8,
+    "dimensions": {
+      "length": 5.5,
+      "width": 2.8,
+      "height": 2.6,
+      "unit": "ft"
+    },
+    "cadShape": "rect",
+    "cadColor": "#84CC16",
+    "model3dType": "patio_lounge",
+    "colors": [
+      "Weathered Charcoal Rattan with Beige Cushions"
+    ],
+    "material": "UV-Resistant Polyethylene Rattan & Powder-Coated Aluminum",
+    "warranty": "3 Years All-Weather Guarantee",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "Resilient outdoor lounge sofa with water-repellent Olefin fabric cushions, tempered glass coffee table, and rustproof aluminum frame.",
+    "featured": true,
+    "festivalSale": true
+  },
+  {
+    "id": 18,
+    "title": "Zen Botanical Tiered Vertical Garden Planter Stand",
+    "room": "exterior",
+    "brand": "Home Centre",
+    "style": "Modern Minimalist",
+    "price": 4999,
+    "originalPrice": 6999,
+    "rating": 4.8,
+    "reviewsCount": 132,
+    "stock": 25,
+    "dimensions": {
+      "length": 3,
+      "width": 1.2,
+      "height": 4.5,
+      "unit": "ft"
+    },
+    "cadShape": "rect",
+    "cadColor": "#65A30D",
+    "model3dType": "planter",
+    "colors": [
+      "Electrostatic Matte Black",
+      "Forest Sage"
+    ],
+    "material": "Galvanized Anti-Rust Steel",
+    "warranty": "2 Years Rust Guarantee",
+    "image": "https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&w=640&q=75",
+    "gallery": [
+      "https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&w=640&q=75"
+    ],
+    "description": "4-tier tiered plant rack accommodating up to 12 potted plants, herbs, and succulents. Perfect for Indian balcony privacy walls.",
+    "featured": false,
+    "festivalSale": false
+  }
+]
